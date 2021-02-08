@@ -15,4 +15,8 @@
 # MGMT01
 1. Create VM with xubuntu iso file added to storage 
 2. start VM and complete instillation process in gui
+
 # Nested ESXI
+1. obtain and add nested OVA file to the data store [Link](https://www.virtuallyghetto.com/nested-virtualization/nested-esxi-virtual-appliance)
+2. create VM from OVA file 
+3. Fill out appropriate blanks then finish creation 
