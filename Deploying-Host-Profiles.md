@@ -1,12 +1,12 @@
-**Why your would use Host Profiles over manually configuration?** <br />
-You would use it for fast set up of new host because you only need to set up the profile once then remediate it how ever often you need to. You also can use it to make changes and updates to more than one host at a time if updates are needed.<br />
-**Are there any places where Host Profiles should not be used?**<br />
-You should not use a host profile in <br />
-**SSH into your ESXI Server and run "esxtop." In a few sentences describe what you are seeing. Look into some of the additional switches/key commands that can be used with "esxtop" what are the benefits of them?**<br />
-It is real-time performance data from an ESXi server.<br />
-The benefit is remote monitor of various aspects of the ESXi through SSH and possibly create scripts that run off the output of specific resalts as well as get status captures for logging and analytics.<br />
-**Deploy a Host Profile that changes 5 settings on your Lab Server with description of the changes and show they have been applied to your server.<br />**
-**Format [tree to setting]: what setting dose (my change or addition)**<br />
+**Why your would use Host Profiles over manually configuration?** <br /> <br />
+You would use it for fast set up of new host because you only need to set up the profile once then remediate it how ever often you need to. You also can use it to make changes and updates to more than one host at a time if updates are needed.<br /><br />
+**Are there any places where Host Profiles should not be used?**<br /><br />
+You should not use a host profile in <br /><br />
+**SSH into your ESXI Server and run "esxtop." In a few sentences describe what you are seeing. Look into some of the additional switches/key commands that can be used with "esxtop" what are the benefits of them?**<br /><br />
+It is real-time performance data from an ESXi server.<br /><br />
+The benefit is remote monitor of various aspects of the ESXi through SSH and possibly create scripts that run off the output of specific resalts as well as get status captures for logging and analytics.<br /><br />
+**Deploy a Host Profile that changes 5 settings on your Lab Server with description of the changes and show they have been applied to your server.<br /><br />**
+**Format [tree to setting]: what setting dose (my change or addition)**<br /><br />
 1. Advanced Configuration Settings > Power System Configuration > Power System > CPU policy: Sets the Power to performance settings for the host CPU (High performance)
 2. Date and time configuration: Set a standard Time Server for the host NTP to use (192.232.20.87)
 3. Security and Services > Security Settings > Security > User Configuration: crates local named users with roles, descriptions, and password on every host attached to the host profile (jfrazer01)
