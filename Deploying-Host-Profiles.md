@@ -10,7 +10,8 @@ The benefit is remote monitor of various aspects of the ESXi through SSH and pos
 1. Advanced Configuration Settings > Power System Configuration > Power System > CPU policy: Sets the Power to performance settings for the host CPU (High performance)
 2. Date and time configuration: Set a standard Time Server for the host NTP to use (192.232.20.87)
 3. Security and Services > Security Settings > Security > User Configuration: crates local named users with roles, descriptions, and password on every host attached to the host profile (jfrazer01)
-4.IPaddress settings > static IPv6 address > Prompt the user for manual IPv6 addresses if no default is available  : makes every host require a static back up IPv6 address to ensure IPv6 compatible network, This will prevent remediation if the static IPv6 address and prefix are not given.
-5. Security Configuration > Service Configuration > FIPS mode > ssh > enabled: disables remote connecting via SSH (False)                                       
+4. IP address settings > static IPv6 address > Prompt the user for manual IPv6 addresses if no default is available  : makes every host require a static back up IPv6 address to ensure IPv6 compatible network, This will prevent remediation if the static IPv6 address and prefix are not given.
+5. Security Configuration > Service Configuration > FIPS mode > ssh > enabled: disables remote connecting via SSH (False)  
+                                     
 <br />**Submit screenshots of the host in compliance of both host profiles**
 
