@@ -19,3 +19,20 @@
 * added the 3 host 
 * made the demo video 
 * updated git wiki
+### 2/15/2021
+* read documentation on host profiles
+* created a host profile from existing host
+* began making edits to the host profile
+* found I could not run remediation 
+### 2/17/2021
+* tried to find error with remediation online
+### 2/19/2021
+* attempted to revert changes one by one to isolate the ishue
+* discovered it was a change to IPv6 rules
+### 2/22/2021
+* Looked into the dependencies that were needed for my IPv6 rule
+* found that I need to give the prefix in host configuration to get it to work
+### 2/24/21
+* troubleshooting with IPv6 to get IPv6 address for the network (fc00::{last 3 in ipv4 address})
+* Had some network errors fixed that were preventing remediation
+* made my videos and submissions for the lab
