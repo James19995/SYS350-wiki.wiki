@@ -1,3 +1,6 @@
+##Time Line
+[2/15-2/24](https://github.com/James19995/SYS350-wiki/wiki/Diary-of-events#2152021-1)
+
 ## Video Of Successful Deployment
 [Link to MP4](https://github.com/James19995/SYS350-wiki/blob/main/successful%20deployment.mp4?raw=true)
 
