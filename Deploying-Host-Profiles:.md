@@ -9,7 +9,7 @@
 1. go to : Menu > Policies and Profiles
 2. go to : Host Profiles
 3. click your new profile
-4. click EDDIT HOST PROFILE
+4. click EDIT HOST PROFILE
 5. In this menu move down a tree you wish to change 
 6. a. If you wish to add something to a branch hover over it and click the Green Pluss
 6. b. If you wish to change a leaf click it and a menu of editable fields will appear on the right
