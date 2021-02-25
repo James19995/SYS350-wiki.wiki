@@ -1,5 +1,30 @@
 ## Build Steps
-1. 
+### Make Host Profile 
+1. go to : Menu > Hosts and Clusters
+2. right click a host 
+3. click Host Profiles > Extract Host Profile... 
+4. Name the profile and describe click ok
+
+### Edit Profile
+1. go to : Menu > Policies and Profiles
+2. go to : Host Profiles
+3. click your new profile
+4. click EDDIT HOST PROFILE
+5. In this menu move down a tree you wish to change 
+6. a. If you wish to add something to a branch hover over it and click the Green Pluss
+6. b. If you wish to change a leaf click it and a menu of editable fields will appear on the right
+7. make any desired changes then click save
+
+### Application Remediation and Compliance  
+1. go to : Menu > Host Profile and Clusters
+2. right click the cluster/host you wish to apply the host profile to
+3. click Host Profiles > Attach Host Profile...
+4. a. (for clusters) go to Configuration > Configuration > Host Profile
+4. b. (for host) go to Configuration > System > Host Profile 
+5. click EDIT HOST CUSTOMIZATIONS... and fill in anything with the Required field as Yes
+6. click OK
+7. click CHECK COMPLIANCE
+8. if failed click REMEDIATE... then check again
 
 ## Time Line
 [2/15-2/24](https://github.com/James19995/SYS350-wiki/wiki/Diary-of-events#2152021-1)
