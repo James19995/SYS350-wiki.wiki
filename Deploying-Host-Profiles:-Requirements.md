@@ -1,3 +1,5 @@
+## Requirements
+
 **Why your would use Host Profiles over manually configuration?** <br /> <br />
 You would use it for fast set up of new host because you only need to set up the profile once then remediate it how ever often you need to. You also can use it to make changes and updates to more than one host at a time if updates are needed.<br /><br />
 **Are there any places where Host Profiles should not be used?**<br /><br />
