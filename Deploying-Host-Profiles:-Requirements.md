@@ -19,3 +19,4 @@ The benefit is remote monitor of various aspects of the ESXi through SSH and pos
                                      
 <br />**Submit screenshots of the host in compliance of both host profiles**
 
+![compliance](https://github.com/James19995/SYS350-wiki/blob/main/image_2021-02-24_190215.png?raw=true)
