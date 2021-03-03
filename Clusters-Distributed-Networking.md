@@ -1,4 +1,4 @@
-### Set Up 
+### Configure a Distributed Network Switch
 1. Menu > Networking 
 2. right click datacenter > distributed Switch > New Distributed Switch...
 3. Name the switch > NEXT
@@ -23,3 +23,17 @@
 
  ### Deliverable
 ![compliance](https://raw.githubusercontent.com/James19995/SYS350-wiki/main/Phase%201.png)
+**Deploy Distributed Networking to all hosts and explain some benefits to this configuration.**
+
+### Tear Down
+1. distributed switch > Actions > Add and Manage Hosts
+3. Remove hosts > NEXT
+4. Select the hosts you want to remove > NEXT> Finish
+
+### Configure VMKernels
+1. host > Configure > Networking > VMkernel adapters > Add Networking...
+2. VMkernel Network Adapter > NEXT
+3. Select an existing standard switch > BROWSE ... > select your switch > OK > NEXT
+4. Set the label
+5. Set the services > NEXT 
+6. Use static IPv4 settings > set IP > NEXT > FINISH
