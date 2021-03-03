@@ -23,7 +23,7 @@
 
  ### Deliverable
 ![compliance](https://raw.githubusercontent.com/James19995/SYS350-wiki/main/Phase%201.png)
-**Deploy Distributed Networking to all hosts and explain some benefits to this configuration.**
+Distributed Networking to all hosts allows for greater segmentation of the network and can ensure high priority devices will always have ports.
 
 ### Tear Down
 1. distributed switch > Actions > Add and Manage Hosts
