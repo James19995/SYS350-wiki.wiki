@@ -36,3 +36,17 @@
 * troubleshooting with IPv6 to get IPv6 address for the network (fc00::{last 3 in ipv4 address})
 * Had some network errors fixed that were preventing remediation
 * made my videos and submissions for the lab
+
+### 3/1/21
+* Obtained and installed VMware workstation on my PC so key presses would be passed to VYoS box
+* Fixed my VYoS by installing rather than running a live image 
+* Reconfigured my VYoS so my system worked properly
+
+### 3/2/21
+* Set up my Distributed Switch 
+* Made my VLAN
+* Made the Port groups
+* Add Host to port groups
+* Removed Host from port groups
+* Set up the VMKernel on the host
+
