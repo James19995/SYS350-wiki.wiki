@@ -20,6 +20,11 @@
 16. NEXT
 17. Select unused vmnics > Assign uplink > OK > NEXT
 18. vmk > Assign port group > desiered port group > OK > NEXT > NEXT > FINISH
+<br />
+<br />
+Deliverable:
+![phase 1 complete ](https://github.com/James19995/SYS350-wiki/blob/main/Phase%201.png?raw=true)
+
 
 
  ### Tear Down
