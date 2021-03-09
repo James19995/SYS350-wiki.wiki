@@ -50,3 +50,14 @@
 * Removed Host from port groups
 * Set up the VMKernel on the host
 
+### 3/5/21 
+* Got the ISO file and uploaded it
+
+### 3/7/21
+* Made the TRUENAS VM
+
+### 3/8/21 
+* Configured TRUENAS
+* Set up the datastores
+* Recorded submission
+* Completed documentation 
