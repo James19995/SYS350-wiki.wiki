@@ -16,3 +16,6 @@
 1. right click the template
 2. New VM from This Template...
 3. Walk through the wizard as normal for VM creation 
+4. Under Clone options pick "Customize the operating system"
+5. Select your VM Customization Spec
+6. Finish the wizard
