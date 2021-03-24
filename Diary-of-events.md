@@ -61,3 +61,16 @@
 * Set up the datastores
 * Recorded submission
 * Completed documentation 
+
+### 3/21/21
+* downloaded the iso for vmware tools
+* Troubleshooted network problems on the esxi
+
+### 3/22/21
+* got the template made in a way that solved the network problems 
+
+### 3/23/21
+* Completed the VM Customization Spec
+* Made the new VM 
+* Edited the GitHub wiki
+* Made the demo video
