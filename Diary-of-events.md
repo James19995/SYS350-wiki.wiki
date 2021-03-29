@@ -74,3 +74,9 @@
 * Made the new VM 
 * Edited the GitHub wiki
 * Made the demo video
+
+### 3/29/21
+* Made the Test VM
+* did the Migration 
+* Made the wiki page
+* Did the SRM lab 
