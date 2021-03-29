@@ -21,7 +21,7 @@ Check DRS is Enabled and Fully Automated
 4. select the destination storage > Next
 5. Select the network > Next > Next > Finish
 
-What is happening to the virtual machine.
+### What is happening to the virtual machine.
 1. VM is encapsulated by a set of files stored on shared storage
 2. The memory and system state are copied to the target ESXI Server
 2. VMotion suspends the source VM
