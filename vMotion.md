@@ -30,4 +30,4 @@ Check DRS is Enabled and Fully Automated
 5. VMotion then pings the router to update its networking 
 6. After internal confirmation the origin VM is removed form the system
 
- [chronological diary of events](link)
+ [chronological diary of events](https://github.com/James19995/SYS350-wiki/wiki/Diary-of-events#32921)
