@@ -76,7 +76,7 @@
 * Made the demo video
 
 ### 3/29/21
-* Made the Test VM
-* did the Migration 
-* Made the wiki page
+* Made the Test VM for vMotion lab 
+* Did the Migration for vMotion lab
 * Did the SRM lab 
+* Made the wiki pages
