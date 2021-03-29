@@ -1,23 +1,33 @@
-- Create a Virtual Machine (No Installed Operating System) named TEST01 on ESXI01. You can select any Linux operating system from the “New VM” Wizard. CPU, Memory, and Network settings can be left as defaults. Disk should be set to 2GB and assigned to the 8GB Datastore. 
+### Create a Virtual Machine (No Installed Operating System) 
+1. actions > New Virtual Machine
+2. Next
+3. name TEST01 > select the datacenter > Next
+4. select ESXI > Next
+5. Select storage > Next > Next
+6. select linux > and a OS > Next
+7. Set disk to 2 GB > Next > Finish
 
-- Configure/Verify your Nested Hosts with the following settings (Document in your Tech Journals) 
+Should be configured already 
+vMotion VMKernel with an IP of 10.0.17.3X  
+3-Node Nested ESXI Cluster 
+1. ESXI > Configure > Networking > VMkernel adapters
+Check DRS is Enabled and Fully Automated 
+1. Cluster > Configure > Services > vSphere DRS
 
-vMotion VMKernel with an IP of 10.0.17.3X (Should be Configured) 
-3-Node Nested ESXI Cluster (Should be Configured) 
-DRS Enabled and Set to Fully Automated  
+### Migrate VM with vMotion while Turned On
+1. Right click VM > Migrate
+2. Change both compute resource and storage > Next
+3. select the destination ESXI > Next
+4. select the destination storage > Next
+5. Select the network > Next > Next > Finish
 
-- Migrate TEST01 (vMotion) from ESXI01 to ESXI02 (Turned On). In your Tech Journal, describe what is happening to the virtual machine. Pay close attention to the VM Console, Recent Tasks (Bottom of Screen), Cluster Stats and the Power Status of the VM. What changes? What Stays the Same?
-
-   
-
-Deliverables:  
-
-- A link to your Github that outlines build steps and a chronological diary of events (by day) indicating the items you accomplished/completed as well to any answers to questions asked above. 
-
-  
-
-Grading Criteria.  
-
-You must meet all the requirements to move on, this includes comprehensive and professional documentation and journaling. 
+What is happening to the virtual machine.
+1. VM is encapsulated by a set of files stored on shared storage
+2. The memory and system state are copied to the target ESXI Server
+2. VMotion suspends the source VM
+3. VMotion Copies the bitmap to the target ESXi Server
+4. VM resumes on the target ESXi Server (The entire process takes less than two seconds on a Gigabit Ethernet network.)
+5. VMotion then pings the router to update its networking 
+6. After internal confirmation the origin VM is removed form the system
 
  
