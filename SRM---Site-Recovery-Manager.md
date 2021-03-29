@@ -30,3 +30,5 @@
 1. Site Recovery home > Recovery Plans Tab > the plan
 2. History > select the Test > Export Report
 3. Select Webpage form the drop down > open in new tab
+
+[Word Doc link with screenshots ](https://github.com/James19995/SYS350-wiki/blob/main/SRM%20-%20Site%20Recovery%20Manager.docx)
