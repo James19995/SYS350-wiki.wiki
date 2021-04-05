@@ -80,3 +80,8 @@
 * Did the Migration for vMotion lab
 * Did the SRM lab 
 * Made the wiki pages
+
+### 4/5/2021
+* File share datastores removed
+* vSAN VMK removed 
+* TrueNAS Decommissioned
