@@ -85,3 +85,5 @@
 * File share datastores removed
 * vSAN VMK removed 
 * TrueNAS Decommissioned
+* Updated VCenter
+* made and remediated baseline to patch 6.7.0
