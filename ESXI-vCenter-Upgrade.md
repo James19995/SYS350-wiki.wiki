@@ -2,11 +2,11 @@ vCenter Upgrade
 
 Download and Upgrade vCenter through the Update Tab of VAMI (vCenter Appliance Management Interface)
 Target Version is vCenter 6.7.0.47000
-to get to VAMI go to port 5480 on your vCenter (IP or url:5480)
-update tab > select the version you want > stage and install
-Check the box > Next
-Check the box > FINSH
-This will leave a large down time
+1. to get to VAMI go to port 5480 on your vCenter (IP or url:5480)
+1. update tab > select the version you want > stage and install
+1. Check the box > Next
+1. Check the box > FINSH
+1. This will leave a large down time
 
 Nested ESXI Upgrade: 
 
