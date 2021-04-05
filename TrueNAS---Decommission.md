@@ -11,8 +11,8 @@
 1. reboot may be required 
 
 ## Remove vSAN VMK Adapter
-1. under networking > VMKernel
-1. right click > remove 
+1. under esxi > Configure> VMKernel adapters
+1. select vSAN adapter > remove
 
 ## Delete TrueNAS Virtual Machine
 1. under virtual machines select TrueNAS
