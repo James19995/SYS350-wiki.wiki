@@ -1,2 +1,2 @@
-sudo snap install powershell --classic
-pwsh
+* sudo snap install powershell --classic
+* pwsh
