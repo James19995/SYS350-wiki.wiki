@@ -87,3 +87,13 @@
 * TrueNAS Decommissioned
 * Updated VCenter
 * made and remediated baseline to patch 6.7.0
+
+### 4/18/2021
+* decommissioned un-needed VMs and host 
+
+### 4/19/2021
+* Added second DC
+* Configured DCs
+* Added domain users 
+* Added domain user groups 
+* Added domain user groups to vcenter with correct permissions 
