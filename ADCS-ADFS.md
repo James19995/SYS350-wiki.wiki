@@ -41,6 +41,18 @@
 1. Open Certification Authority > Issued Certificates you should start seeing your computers have requested and obtained a certificate.
 
 ## ADFS 
+### Request the SSL certificate:
+windows+R > mmc > Enter 
+File > Add/remove Snap-in
+Certificates > add > Computer account > next > Finish > ok
+Certificates > right click Personal > Select All Tasks > Advanced Operations > Create Custom Request
+next > Proceed without enrollment policy > next > (No template) CNG key > PKCS#10 > next
+Details > Properties >
+General tab > select a Friendly name > select a description > apply
+Subject tab > provide Common name > Organization > Organization unit > Locality > State > Country > apply
+Private key tab > Key options > Key size > 2048 > Make private key exportable > apply > ok > next
+save the file > Base 64 > Finish 
+### singing the certificate: 
 
 
  
