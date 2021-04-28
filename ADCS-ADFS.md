@@ -85,7 +85,7 @@ Did not happen do to lab issues <br/>
 
 ## Questions:
 **What else is installed and configured when setting up ADFS? How do you think this is leveraged?** <br/>
-A windows Internal database is made. It will be used to store ADFS configurations. "The AD FS configuration database defines the set of parameters that a Federation Service requires to identify partners, certificates, attribute stores, claims, and various data about these associated entities." -[Microsoft](https://docs.microsoft.com/en-us/windows-server/identity/ad-fs/technical-reference/the-role-of-the-ad-fs-configuration-database#:~:text=The%20AD%20FS%20configuration%20database%20stores%20all%20the%20configuration%20data,is%2C%20the%20Federation%20Service).&text=WID%20uses%20a%20relational%20data,management%20user%20interface%20(UI).) <br/>
+A windows Internal database is made. It will be used to store ADFS configurations. "The AD FS configuration database defines the set of parameters that a Federation Service requires to identify partners, certificates, attribute stores, claims, and various data about these associated entities." -[Microsoft](https://docs.microsoft.com/en-us/windows-server/identity/ad-fs/technical-reference/the-role-of-the-ad-fs-configuration-database#:~:text=The%20AD%20FS%20configuration%20database%20stores%20all%20the%20configuration%20data,is%2C%20the%20Federation%20Service) <br/>
 
 **What is the purpose of Device Registration?** <br/>
 Activating DRS allows users to register devices to the domain. It creates a device object in an AD user account and issues a certs to the device that represents its identity when authenticating to the domain. This allows devices to access the domains hosted resources. <br/>
