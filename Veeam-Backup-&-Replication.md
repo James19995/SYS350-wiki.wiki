@@ -35,5 +35,20 @@
 * Convert MGMT to a template incase of failure
 * Home > Backups Disk > Job > MGMT01 > Entire VM > Next > Next > Next > OK
 * When you return to vsphere a new MGMT01 will exsit > power on and sign in to check for file corruption 
+* Go Back to Veeam 
 * Home > Last 24 Hours > there should be a success record for the Restore like this <br/> 
 ![pic](https://github.com/James19995/SYS350-wiki/blob/main/image_2021-05-02_143046.png?raw=true)
+* Now that we know Veeam is up and running and functional we can make new jobs for any of the VMs we feel are critical
+
+# Final Notes
+Dont Change VM names without updating the related Jobs <br/>
+Remember that every backups take up space proportional to the VM its coming from and without enough free space Veeam will stop working. Because of this it is important to:
+* Keep adequate space available for Veeam 
+* audit old files
+* set automated deletion with the Retention policy option where possible 
+* Make efforts to keep backups to key infrastructure/irreplaceable VMs only 
+<br/> 
+Use automation to your advantage by: 
+* running backups on a set schedule to avoid impact on network
+* picking times when VMs are in low use or powered down to lower the chance of file corruption or partial data MG
+
