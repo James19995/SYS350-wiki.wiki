@@ -26,7 +26,7 @@
 * Next > Populate > Select your second HHD > Next > Populate > Next > Next > Apply > Next > Finish > Yes
 
 ## First backup 
-* Backup Job > Virtual Machine... > Next > Add... > select MGMT01 > Next > Select the New Repo > Retention policy : 1 days > Next > Next 
+* Backup Job > Virtual Machine... > Next > Add... > select MGMT01 > Next > Select the New Repo > Retention policy : 1 restore points > Next > Next 
 * check Run the job automatically > Everyday @ 11:00 PM > Check Terminate job if... > window... > Denied 9am to 4:59pm > Apply > check Run the job when I click Finish > Finish
 * go back to Home if it's between 9-5 the status should say stopped
 * right click > run full > yes > yes
