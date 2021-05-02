@@ -46,8 +46,8 @@ Remember that every backups take up space proportional to the VM its coming from
 * Keep adequate space available for Veeam 
 * audit old files
 * set automated deletion with the Retention policy option where possible 
-* Make efforts to keep backups to key infrastructure/irreplaceable VMs only 
-<br/> <br/>
+* Make efforts to keep backups to key infrastructure/irreplaceable VMs only <br/>
+<br/> 
 Use automation to your advantage by: <br/>
 * running backups on a set schedule to avoid impact on network
 * picking times when VMs are in low use or powered down to lower the chance of file corruption or partial data MG
