@@ -45,6 +45,7 @@ Dont Change VM names without updating the related Jobs <br/><br/>
 Remember that every backups take up space proportional to the VM its coming from and without enough free space Veeam will stop working. Because of this it is important to:
 * Keep adequate space available for Veeam 
 * audit old files
+* Not all VMs change regularly so manual backups with changes may save space and be the better choice when compared to automated jobs
 * set automated deletion with the Retention policy option where possible 
 * Make efforts to keep backups to key infrastructure/irreplaceable VMs only <br/>
 
