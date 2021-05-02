@@ -35,4 +35,5 @@
 * Convert MGMT to a template incase of failure
 * Home > Backups Disk > Job > MGMT01 > Entire VM > Next > Next > Next > OK
 * When you return to vsphere a new MGMT01 will exsit > power on and sign in to check for file corruption 
-* Home > Last 24 Hours > there should be a success record for the Restore like this![pic](https://github.com/James19995/SYS350-wiki/blob/main/image_2021-05-02_143046.png?raw=true)
+* Home > Last 24 Hours > there should be a success record for the Restore like this <br/> 
+![pic](https://github.com/James19995/SYS350-wiki/blob/main/image_2021-05-02_143046.png?raw=true)
