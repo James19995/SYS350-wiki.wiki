@@ -51,6 +51,7 @@
 ![pic](https://github.com/James19995/SYS350-wiki/blob/main/image_2021-05-03_045845.png?raw=true)
 
 # Final Notes
+DO NOT BACK UP VEEAM SERVER <br/> <br/>
 Dont Change VM names without updating the related Jobs <br/><br/>
 Remember that every backups take up space proportional to the VM its coming from and without enough free space Veeam will stop working. Because of this it is important to:
 * Keep adequate space available for Veeam 
