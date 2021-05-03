@@ -56,3 +56,7 @@ Remember that every backups take up space proportional to the VM its coming from
 * running backups on a set schedule to avoid impact on network
 * picking times when VMs are in low use or powered down to lower the chance of file corruption or partial data MG
 
+### More Resources 
+* [Veeam How To Series](https://youtube.com/playlist?list=PL0afnnnx_OVCdhlQvHDtQXtk-HGkX02zZ)
+* [Veeam Support Page ](https://www.veeam.com/support.html) *sign in may be required for full support
+* [Veeam Official Documentation Repository](https://www.veeam.com/download-version.html?tab=current&ad=in-text-link) 
