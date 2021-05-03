@@ -1,7 +1,14 @@
-# Pre-Lab
-* Create a new windows server VM with 2 mounted 
-* Add the new server to the network appropriately 
-* Grab the ISO from [link 1](https://www.veeam.com/send_license/virtual-machine-backup-solution-free/) [link 2](https://www.veeam.com/virtual-machine-backup-solution-free-download.html)
+# Requirements & Proposed Outcome
+## Preparation Requirements
+* New windows server VM with 2 mounted HHD
+* Add the new server to the network appropriately with IP and DNS
+* Veeam Instillation ISO from [link 1](https://www.veeam.com/send_license/virtual-machine-backup-solution-free/) or [link 2](https://www.veeam.com/virtual-machine-backup-solution-free-download.html) on the new server 
+## major components
+* Veeam Server
+* vSphere instance 
+* VMs
+## proposed architecture 
+![Architecture](https://github.com/James19995/SYS350-wiki/blob/main/image_2021-05-03_171627.png?raw=true)
 
 # Install
 * import the ISO file to the new windows server
