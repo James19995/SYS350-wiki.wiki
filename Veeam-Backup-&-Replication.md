@@ -8,7 +8,7 @@
 * vSphere instance 
 * Network VMs
 ## Proposed Architecture 
-![Architecture](https://github.com/James19995/SYS350-wiki/blob/main/image_2021-05-03_171627.png?raw=true)
+![Architecture](https://github.com/James19995/SYS350-wiki/blob/main/image_2021-05-03_172456.png?raw=true)
 
 # Install
 * import the ISO file to the new windows server
