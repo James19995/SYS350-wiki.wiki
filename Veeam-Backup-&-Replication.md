@@ -38,7 +38,10 @@
 * Go Back to Veeam 
 * Home > Last 24 Hours > there should be a success record for the Restore like this <br/> 
 ![pic](https://github.com/James19995/SYS350-wiki/blob/main/image_2021-05-02_143046.png?raw=true)
-* Now that we know Veeam is up and running and functional we can make new jobs for any of the VMs we feel are critical
+* Backups may finish with a warning rather than success if storage is low
+* Now that we know Veeam is up and running and functional we can make new jobs for any of the VMs we feel are critical 
+* once that job is run you should have backups of the network in  Home > Backups > Disk <br/>
+![pic](https://github.com/James19995/SYS350-wiki/blob/main/image_2021-05-03_045845.png?raw=true)
 
 # Final Notes
 Dont Change VM names without updating the related Jobs <br/><br/>
