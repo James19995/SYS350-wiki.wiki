@@ -6,7 +6,7 @@
 ## Major Components
 * Veeam Server
 * vSphere instance 
-* VMs
+* Network VMs
 ## Proposed Architecture 
 ![Architecture](https://github.com/James19995/SYS350-wiki/blob/main/image_2021-05-03_171627.png?raw=true)
 
